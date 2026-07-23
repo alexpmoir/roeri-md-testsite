@@ -1,0 +1,12 @@
+/* Minimal styling so the pages render like a real site. */
+* { box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; margin: 0; color: #1a1a2e; line-height: 1.5; }
+header { display: flex; align-items: center; justify-content: space-between; padding: 1rem 2rem; border-bottom: 1px solid #eee; }
+nav a { margin-left: 1.25rem; color: #3a3a5a; text-decoration: none; }
+main { max-width: 720px; margin: 0 auto; padding: 3rem 1.5rem; }
+.hero h1 { font-size: 2.25rem; margin-bottom: .5rem; }
+.cta { background: #2d5bff; color: #fff; border: 0; padding: .75rem 1.5rem; border-radius: 8px; font-size: 1rem; cursor: pointer; }
+.signup { margin-top: 3rem; }
+.signup form { display: flex; gap: .75rem; align-items: end; flex-wrap: wrap; }
+.signup input { padding: .6rem; border: 1px solid #ccc; border-radius: 6px; }
+footer { padding: 2rem; text-align: center; color: #777; border-top: 1px solid #eee; }

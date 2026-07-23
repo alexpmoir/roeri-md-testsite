@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>TaskFlow — simple project tracking for small teams</title>
+  <!-- Deliberately missing: <meta name="description"> and <meta name="viewport">.
+       og:description / og:locale are present so Roeri's meta-description and
+       html-lang fixes have a source to copy from (they become "auto_fix"). -->
+  <meta property="og:title" content="TaskFlow">
+  <meta property="og:description" content="TaskFlow keeps your team's projects, tasks, and deadlines in one simple board.">
+  <meta property="og:locale" content="en_GB">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <!-- Broken image: logo.png does not exist in the repo -> 404 -->
+    <img src="logo.png" alt="TaskFlow logo" width="140">
+    <nav>
+      <a href="about.html">About</a>
+      <!-- Broken internal link: pricing.html does not exist -> 404 -->
+      <a href="pricing.html">Pricing</a>
+      <!-- Dead link: goes nowhere -->
+      <a href="#">Docs</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Project tracking that stays out of your way</h1>
+      <p>One board for every project. No setup, no clutter.</p>
+      <!-- Dead button: no handler, nothing happens on click -->
+      <button class="cta">Start free trial</button>
+    </section>
+
+    <section class="signup">
+      <h2>Get product updates</h2>
+      <!-- Form with a required field but no action and no feedback on submit -->
+      <form>
+        <label>
+          Email
+          <input type="email" name="email" required placeholder="you@company.com">
+        </label>
+        <button type="submit">Subscribe</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 TaskFlow. A throwaway test site for Roeri Master Diagnose.</p>
+  </footer>
+
+  <script src="config.js"></script>
+</body>
+</html>
